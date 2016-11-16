@@ -1,5 +1,6 @@
 **Example response on an individual item**
 
+
 ```json
 {  
    "title": "Broken Paisley Flannel Zip Up Shirt",
