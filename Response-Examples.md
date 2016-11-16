@@ -2,17 +2,30 @@
 
 ```json
 {  
-   "title":"Multi Plaid Flannel Jersey",
-   "style":"Red",
-   "link":"http://www.supremenewyork.com/shop/shirts/f4w8koltz/eyam8bv3g",
-   "description":"All cotton flannel.",
-   "addCartURL":"http://www.supremenewyork.comundefined",
-   "price":128,
-   "image":"http://d17ol771963kd3.cloudfront.net/120846/ma/zkR1VTBolCw.jpg",
-   "sizesAvailable":[ "Medium", "Large" ],
-   "images":[  
-      "https://d17ol771963kd3.cloudfront.net/120846/zo/zkR1VTBolCw.jpg"
+   "title": "Broken Paisley Flannel Zip Up Shirt",
+   "style" :"Black",
+   "link": "http://www.supremenewyork.com/shop/shirts/lrmboehst/z5wkhr78p",
+   "description": "All cotton flannel with full zip closure. Patch pockets on chest with flap closures.",
+   "addCartURL": "http://www.supremenewyork.com/shop/shirts/eg14t3l6m",
+   "price": 128,
+   "image": "http://d17ol771963kd3.cloudfront.net/120911/ma/DaUlTasALx0.jpg",
+   "sizesAvailable": [
+    {
+      "id": 39440,
+      "size": "Medium"
+    },
+    {
+      "id": 39441,
+      "size": "Large"
+    },
+    {
+      "id": 39442,
+      "size": "XLarge"
+    }
    ],
-   "availability":"Sold Out"
+   "images":[  
+      "http://www.supremenewyork.com/shop/shirts/lrmboehst/z5wkhr78p"
+   ],
+   "availability": "Available"
 }
 ```
