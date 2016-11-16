@@ -3,7 +3,7 @@
 ```json
 {  
    "title": "Broken Paisley Flannel Zip Up Shirt",
-   "style" :"Black",
+   "style" : "Black",
    "link": "http://www.supremenewyork.com/shop/shirts/lrmboehst/z5wkhr78p",
    "description": "All cotton flannel with full zip closure. Patch pockets on chest with flap closures.",
    "addCartURL": "http://www.supremenewyork.com/shop/shirts/eg14t3l6m",
